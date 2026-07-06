@@ -19,4 +19,5 @@ function addTeamMember (member: Member){
     Rad5Team.push(member)
 }
 addTeamMember({name: "Emily", age: 23, role: "staff"})
+addTeamMember({name: "Vivian", age: 16, role: "student"})
 console.log(Rad5Team);
